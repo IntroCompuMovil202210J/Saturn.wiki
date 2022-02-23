@@ -4,9 +4,13 @@ Actualmente nos encontramos trabajando en nuestro proximo proyecto el cual lleva
 
 # Integrantes
 Juan Camilo Merchan
+
 Carlos Loreto
+
 ​Pablo Bright
+
 Harold Pinilla​
+
 Nicolas Vargas
   
 # MockUps
