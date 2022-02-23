@@ -20,6 +20,8 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 # Sección de entregables
 
 Pueden ver el diagrama de historias de usuario y el diagrama de clases iniciales del proyecto en la carpeta _Wiki_images_ que se encuentra en la pestaña Code de este repositorio
+
+![](Wiki_images/Diagrama_de_clases.png)
   
 # MockUps
 
