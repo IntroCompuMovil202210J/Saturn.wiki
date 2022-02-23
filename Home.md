@@ -3,7 +3,7 @@
 Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llevará por nombre **Saturn**
 
 # Integrantes
-**Juan Camilo Merchan**
+**Juan Camilo Merchán**
 
 **Carlos Loreto**
 
@@ -15,7 +15,7 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 
 > _Acerca de mi:_ Soy estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, apasionado por el manejo de las nuevas tecnologías y el uso de herramientas de software para la resolución de problemas cotidianos a los que se enfrentan las personas. Me considero una persona amable, honesta, respetuosa y trato en todo momento de superarme a mi mismo para mejorar como persona y como profesional.
 
-**Nicolas Vargas**
+**Nicolás Vargas**
 
 # Sección de entregables
 
