@@ -1,6 +1,6 @@
 # Bienvenido a la wiki de La Furgoneta de la programación!
 
-Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llevará por nombre Saturn
+Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llevará por nombre **Saturn**
 
 # Integrantes
 **Juan Camilo Merchan**
