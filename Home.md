@@ -19,13 +19,13 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 
 # Sección de entregables
 
-##Diagrama de clases
+## Diagrama de clases
 
 ![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/Diagrama_de_clases.png)
 
-##Historia de usuario
+## Historia de usuario
 
-
+![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/Historias_de_usuario.png)
   
 # MockUps
 
