@@ -19,9 +19,13 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 
 # Sección de entregables
 
-Pueden ver el diagrama de historias de usuario y el diagrama de clases iniciales del proyecto en la carpeta _Wiki_images_ que se encuentra en la pestaña Code de este repositorio
+##Diagrama de clases
 
-![](Wiki_images/Diagrama_de_clases.png)
+![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/Diagrama_de_clases.png)
+
+##Historia de usuario
+
+
   
 # MockUps
 
