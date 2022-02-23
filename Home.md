@@ -3,19 +3,19 @@
 Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llevará por nombre Saturn
 
 # Integrantes
-* Juan Camilo Merchan
+**Juan Camilo Merchan**
 
-* Carlos Loreto
+**Carlos Loreto**
 
-​* Pablo Bright
+**Pablo Bright**
 
-* Harold Pinilla​
+**Harold Pinilla​**
 
 Foto: https://ibb.co/gV9ctmy
 
 Acerca de mi: Soy estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, apasionado por el manejo de las nuevas tecnologías y el uso de herramientas de software para la resolución de problemas cotidianos a los que se enfrentan las personas. Me considero una persona amable, honesta, respetuosa y trato en todo momento de superarme a mi mismo para mejorar como persona y como profesional.
 
-* Nicolas Vargas
+**Nicolas Vargas**
   
 # MockUps
 
