@@ -8,6 +8,7 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 ![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/Foto%20Juan%20Camilo%20Merchan.jpg)
 
 > _Acerca de mi_: Soy un estudiante de ingenieria de sistemas de la Universidad Javeriana de Bogota proveniente de Bucaramanga, Santander. Desde pequeño he tenido una gran pasion por los dispositivos electronicos, sobre todo los computadores personales y las consolas de video juegos. Tengo experiencia en C, C++, Python, Java y Mips Assembler.
+
 **Carlos Loreto**
 
 **Pablo Bright**
