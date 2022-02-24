@@ -19,7 +19,7 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 
 ![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/NicolasVargas.png)
 
->_Acerca de mi:_Estudio ingenieria de sistema en la Pontificia Universidad Javeriana, me gusta la computación grafica y la inteligencia artificial, entre mis hoobis estan los videojuegos, el modelado 3D y los deportes extremos
+>_Acerca de mi:_ Estudio ingenieria de sistema en la Pontificia Universidad Javeriana, me gusta la computación grafica y la inteligencia artificial, entre mis hoobis estan los videojuegos, el modelado 3D y los deportes extremos
 
 # Sección de entregables
 
