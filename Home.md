@@ -5,7 +5,7 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 # Integrantes
 **Juan Camilo Merchán**
 
-![](Wiki_images/Foto Juan Camilo Merchan.jpg)
+![]("Wiki_images/Foto Juan Camilo Merchan.jpg")
 
 > _Acerca de mi_: Soy un estudiante de ingenieria de sistemas de la Universidad Javeriana de Bogota proveniente de Bucaramanga, Santander. Desde pequeño he tenido una gran pasion por los dispositivos electronicos, sobre todo los computadores personales y las consolas de video juegos. Tengo experiencia en C, C++, Python, Java y Mips Assembler.
 **Carlos Loreto**
