@@ -13,7 +13,7 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 
 **Pablo Bright**
 
-![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/PabloBright.jpeg|width=100)
+![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/PabloBright.jpeg |width=100)
 
 > _Acerca de mi_: Soy estudiante de ingeniería de sistemas en la Javeriana y soy de Bogotá. Desde pequeño me ha impresionado las tecnologías que se han hecho cada vez más parte de nuestras vidas, y esa curiosidad me ha llevado a querer entender un poco más y aprender a aprovecharlos lo más posible. Fuera del estudio me gusta mucho el deporte y los videojuegos, de estos he logrado sacar valores como la disciplina, resiliencia o dedicación entre otros.
 
