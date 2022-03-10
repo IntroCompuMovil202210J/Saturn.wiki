@@ -10,7 +10,7 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 > _Acerca de mi_: Soy un estudiante de ingeniería de sistemas de la Universidad Javeriana de Bogotá proveniente de Bucaramanga, Santander. Desde pequeño he tenido una gran pasión por los dispositivos electrónicos, sobre todo los computadores personales y las consolas de video juegos. Tengo experiencia en C, C++, Python, Java y Mips Assembler.
 
 **Carlos Loreto**
-
+![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/PabloBright.jpeg)
 > _Acerca de mi_: Estudiante de Ingeniería de Sistemas de la Universidad Javeriana, vivo en Bogotá hace 4 años pero soy de Venezuela, mi pasión es la ciberseguridad y los negocios. Actualmente trabajo en mis emprendimientos pero también disfruto jugar tenis y tocar piano en el tiempo libre.
 **Pablo Bright**
 
