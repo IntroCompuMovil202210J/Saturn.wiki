@@ -12,6 +12,7 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 **Carlos Loreto**
 
 **Pablo Bright**
+![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/PabloBright.jpeg)
 
 **Harold Pinilla​**
 
