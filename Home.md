@@ -12,6 +12,7 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 **Carlos Loreto**
 
 > _Acerca de mi_: Estudiante de Ingeniería de Sistemas de la Universidad Javeriana, vivo en Bogotá hace 4 años pero soy de Venezuela, mi pasión es la ciberseguridad y los negocios. Actualmente trabajo en mis emprendimientos pero también disfruto jugar tenis y tocar piano en el tiempo libre.
+
 **Pablo Bright**
 
 ![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/PabloBright.jpeg)
