@@ -7,12 +7,15 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 
 ![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/Foto%20Juan%20Camilo%20Merchan.jpg)
 
-> _Acerca de mi_: Soy un estudiante de ingenieria de sistemas de la Universidad Javeriana de Bogota proveniente de Bucaramanga, Santander. Desde pequeño he tenido una gran pasion por los dispositivos electronicos, sobre todo los computadores personales y las consolas de video juegos. Tengo experiencia en C, C++, Python, Java y Mips Assembler.
+> _Acerca de mi_: Soy un estudiante de ingeniería de sistemas de la Universidad Javeriana de Bogotá proveniente de Bucaramanga, Santander. Desde pequeño he tenido una gran pasión por los dispositivos electrónicos, sobre todo los computadores personales y las consolas de video juegos. Tengo experiencia en C, C++, Python, Java y Mips Assembler.
 
 **Carlos Loreto**
 
 **Pablo Bright**
+
 ![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/PabloBright.jpeg)
+
+> _Acerca de mi_: Soy estudiante de ingeniería de sistemas en la Javeriana y soy de Bogotá. Desde pequeño me ha impresionado las tecnologías que se han hecho cada vez más parte de nuestras vidas, y esa curiosidad me ha llevado a querer entender un poco más y aprender a aprovecharlos lo más posible. Fuera del estudio me gusta mucho el deporte y los videojuegos, de estos he logrado sacar valores como la disciplina, resiliencia o dedicación entre otros.
 
 **Harold Pinilla​**
 
@@ -24,7 +27,7 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 
 ![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/NicolasVargas.png)
 
->_Acerca de mi:_ Estudio ingenieria de sistema en la Pontificia Universidad Javeriana, me gusta la computación grafica y la inteligencia artificial, entre mis hobbies estan los videojuegos, el modelado 3D y los deportes extremos, se programar en c++, java, c, python y assembler.
+>_Acerca de mi:_ Estudio ingeniería de sistema en la Pontificia Universidad Javeriana, me gusta la computación grafica y la inteligencia artificial, entre mis hobbies están los videojuegos, el modelado 3D y los deportes extremos, sé programar en c++, java, c, python y assembler.
 
 # Sección de entregables
 
