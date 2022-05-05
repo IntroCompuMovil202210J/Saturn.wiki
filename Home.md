@@ -37,7 +37,7 @@ Actualmente nos encontramos trabajando en nuestro próximo proyecto el cual llev
 
 ## Diagrama de clases
 
-![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/Diagrama_de_clases.png)
+![](https://github.com/IntroCompuMovil202210J/Saturn/blob/main/Wiki_images/diagrama%20clases.png) 
 
 ## Historia de usuario
 
